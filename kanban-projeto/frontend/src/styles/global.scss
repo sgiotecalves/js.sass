@@ -1,0 +1,13 @@
+@use "./index" as *;
+
+body {
+  font-family: $font-stack;
+  margin: 0;
+  background: $secondary;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 2rem;
+}
